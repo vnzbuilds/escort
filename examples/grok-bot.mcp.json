@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "taglish-listener-stdio": {
+      "command": "python",
+      "args": [
+        "-m",
+        "taglish_listener",
+        "serve",
+        "--transport",
+        "stdio",
+        "--replay",
+        "--transcriber",
+        "scripted",
+        "--spark",
+        "auto",
+        "--segmenter",
+        "auto"
+      ]
+    },
+    "taglish-listener-http": {
+      "url": "http://127.0.0.1:8747/mcp"
+    }
+  }
+}
