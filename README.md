@@ -1,5 +1,7 @@
 # Escort
 
+![Escort: live meeting companion that flags note conflicts mid-call](docs/banner.webp)
+
 **Pitch:** Escort is a live scope-creep guard for Taglish client calls. It escorts Muse through the meeting. This is not a recorder. It holds one meeting's live state, flags the moment you are about to agree to something the PRD forbids, and deletes that state when the call is over.
 
 The state is the product: PRD sections, Me and Them turns, commitments (who, what, when), open items, and the last frame that actually changed. A conflict card is pushed onto the panel on its own, while the line is still going or in the instant after it ends. It cites the PRD section and carries a crop of the screen region as evidence. You do not query for it.
